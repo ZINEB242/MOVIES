@@ -13,7 +13,7 @@ const movies =  [
     director: "Christopher Nolan",
     rating: 8.8,
     duration: "148 min",
-    poster: "https://image.tmdb.org/t/p/w500/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg",
+    poster: movie1,
   },
   {
     id: 2,

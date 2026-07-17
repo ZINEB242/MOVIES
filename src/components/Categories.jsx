@@ -7,9 +7,9 @@ function Categories(){
 
         <section className="container py-5">
 
-            <h2 className="mb-5">
-                Drama
-            </h2>
+            <h5 className="category-subtitle">
+            MOVIE COLLECTION
+        </h5>
 
             <div className="row">
 
