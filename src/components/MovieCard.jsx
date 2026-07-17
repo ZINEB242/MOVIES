@@ -1,4 +1,4 @@
-function movieCard(props){
+function MovieCard(props){
 
     return(
 

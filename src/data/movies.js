@@ -4,7 +4,7 @@ import movie3 from "../assets/Movies/Movie3.jpg";
 import movie4 from "../assets/Movies/Movie4.jpg";
 import movie5 from "../assets/Movies/Movie5.jpg";
 import movie6 from "../assets/Movies/Movie6.jpg";
-const movies = [
+const movies =  [
   {
     id: 1,
     title: "Inception",

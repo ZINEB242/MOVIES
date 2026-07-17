@@ -15,11 +15,11 @@ function Categories(){
 
                 {movies.map((movie)=>(
                     <MovieCard
-                        key={movie.id}
-                        title={movie.title}
-                        image={movie.image}
-                        description={movie.description}
-                    />
+    key={movie.id}
+    title={movie.title}
+    image={movie.poster}
+    description={movie.genre}
+/>
                 ))}
 
             </div>

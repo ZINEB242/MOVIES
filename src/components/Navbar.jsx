@@ -7,7 +7,7 @@ function Navbar() {
         <a className="navbar-brand logo" href="#">
           MOVIES
         </a>
-
+{/* logo.png */}
         <ul className="navbar-nav ms-auto">
 
           <li className="nav-item">
