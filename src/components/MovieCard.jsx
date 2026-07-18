@@ -18,7 +18,7 @@ function MovieCard(props){
                     <p>{props.description}</p>
 
                     <button className="btn btn-danger">
-                        Watch Now
+                        Watch Now !
                     </button>
 
                 </div>
