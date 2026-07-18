@@ -692,3 +692,62 @@ body{
     box-shadow:none;
 
 }
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+.search-input{
+
+    width:0;
+
+    opacity:0;
+
+    padding:10px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    transition:.45s;
+
+    margin-right:12px;
+
+}
+
+.search-input.active{
+
+    width:250px;
+
+    opacity:1;
+
+    padding:10px 18px;
+
+}
+
+.nav-icon{
+
+    font-size:28px;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.nav-icon:hover{
+
+    color:#E50914;
+
+}
